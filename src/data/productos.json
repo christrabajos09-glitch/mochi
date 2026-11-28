@@ -1,6 +1,6 @@
 [
   {
-    "nombre": "Marciano de Fresa con chocolate",
+    "nombre": "Marciano de Fresa",
     "descripcion": "Cremosa fresa con el toque justo de chocolate para un antojo refrescante.",
     "precio": 2.0,
     "imagen": "productos/producto final fresa.jpg",
@@ -8,7 +8,7 @@
     "destacado": true
   },
   {
-    "nombre": "Marciano de lucuma con chocolate",
+    "nombre": "Marciano de lucuma",
     "descripcion": "La dulzura suave de la lúcuma acompañada de una capa de chocolate.",
     "precio": 2.0,
     "imagen": "productos/producto final lucuma.jpg"
