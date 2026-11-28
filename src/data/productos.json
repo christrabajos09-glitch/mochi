@@ -3,7 +3,7 @@
     "nombre": "Marciano de Fresa",
     "descripcion": "Cremosa fresa con el toque justo de chocolate para un antojo refrescante.",
     "precio": 2.0,
-    "imagen": "productos/producto final fresa.jpg",
+    "imagen": "productos/sabor a fresa.jpg",
     "etiqueta": "Más vendido",
     "destacado": true
   },
@@ -11,13 +11,24 @@
     "nombre": "Marciano de lucuma",
     "descripcion": "La dulzura suave de la lúcuma acompañada de una capa de chocolate.",
     "precio": 2.0,
-    "imagen": "productos/producto final lucuma.jpg"
+    "imagen": "productos/sabor a lucuma.jpg"
   },
   {
     "nombre": "marciano de oreo",
     "descripcion": "Todo el sabor cremoso con trocitos de galleta bien fríos y cargados.",
     "precio": 2.0,
-    "imagen": "productos/producto final oreo.jpg"
+    "imagen": "productos/sabor a oreo.jpg"
+  },
+  {
+    "nombre": "marciano de maracuya",
+    "descripcion": "Refrescante, cítrico y con el equilibrio perfecto entre dulce y ácido.",
+    "precio": 2.0,
+    "imagen": "productos/sabor a maracuya.jpg"
+  },
+  {
+    "nombre": "marciano de piña",
+    "descripcion": "Súper cremoso, heladito y lleno de sabor tropical",
+    "precio": 2.0,
+    "imagen": "productos/sabor a piña.jpg"
   }
-
 ]
