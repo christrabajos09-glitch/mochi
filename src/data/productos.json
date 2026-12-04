@@ -1,6 +1,6 @@
 [
   {
-    "nombre": "Marciano de Fresa",
+    "nombre": "Marciano de Fresa con leche",
     "descripcion": "Cremosa fresa con el toque justo de chocolate para un antojo refrescante.",
     "precio": 2.0,
     "imagen": "productos/sabor a fresa.jpg",
@@ -22,13 +22,13 @@
   {
     "nombre": "marciano de maracuya",
     "descripcion": "Refrescante, cítrico y con el equilibrio perfecto entre dulce y ácido.",
-    "precio": 2.0,
+    "precio": 1.5,
     "imagen": "productos/sabor a maracuya.jpg"
   },
   {
     "nombre": "marciano de piña",
     "descripcion": "Súper cremoso, heladito y lleno de sabor tropical",
-    "precio": 2.0,
+    "precio": 1.5,
     "imagen": "productos/sabor a piña.jpg"
   }
 ]
